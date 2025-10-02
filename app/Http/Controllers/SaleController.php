@@ -2,19 +2,11 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-
-use App\Models\Service;
-use App\Models\Account;
-use App\Models\Client;
-use App\Models\Profile;
-use Illuminate\Http\Request;
-
-use App\Models\Service;
 use App\Models\Account;
 use App\Models\Client;
 use App\Models\Profile;
 use App\Models\Sale;
+use App\Models\Service;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 

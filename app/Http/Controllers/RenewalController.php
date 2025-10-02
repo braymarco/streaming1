@@ -2,11 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-
-use App\Models\Profile;
-use Illuminate\Http\Request;
-
 use App\Models\Profile;
 use App\Models\Renewal;
 use Illuminate\Http\Request;
